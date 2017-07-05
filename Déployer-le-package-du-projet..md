@@ -1,4 +1,4 @@
-# Déploiement du projet WebServices.
+Déploiement du projet WebServices.
 
 Le projet que nous allons déployer ci-dessous, est un projet Java.
 
