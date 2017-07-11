@@ -7,11 +7,18 @@
 
 ### Etape 1 - Création du projet
 Dans un premier temps, il est nécessaire de créer un nouveau projet dans Eclipse de type «Dynamic Web Project».
+> File -> New -> Dynamic Web Project
+
 De multiples options sont disponibles ici pour modifier votre projet comme bon vous semble.
+
 
 ### Etape 2 - Sélection du serveur
 Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dans cet exemple, Apache Tomcat v8.0.
 
+
 ### Etape 3 - Création de Company.java
 Prochaine étape, la création de la classe Company.java. 
-C'est la classe contenant les méthodes et attributs de chaque "Company" de notre annuaire.
+C'est la classe contenant la logique méthier, les méthodes et attributs de chaque "Company" de notre annuaire.
+
+
+### Etape 4 - Création de l'interface CompanyService
