@@ -18,7 +18,11 @@ Une fois la création du projet terminée, il est nécessaire de sélectionner l
 
 ### Etape 3 - Création de Company.java
 Prochaine étape, la création de la classe Company.java. 
-C'est la classe contenant la logique méthier, les méthodes et attributs de chaque "Company" de notre annuaire.
+C'est la classe contenant la logique métier de chaque "Company" de notre annuaire.
+> Effectuer un clic-droit sur le dossier JavaResources/src/[package] puis : New -> Class (Java)
+On nomme cette classe «Company».
+
+Nous allons maintenant la remplir, de son constructeur, ses attributs et ses méthodes.
 
 
 ### Etape 4 - Création de l'interface CompanyService
