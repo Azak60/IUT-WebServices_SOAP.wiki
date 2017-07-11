@@ -7,7 +7,7 @@
 
 ### Etape 1 - Création du projet
 Dans un premier temps, il est nécessaire de créer un nouveau projet dans Eclipse de type «Dynamic Web Project».
-De multiples options sont disponibles ici.
+De multiples options sont disponibles ici pour modifier votre projet comme bon vous semble.
 
 ### Etape 2 - Sélection du serveur
 Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dans cet exemple, Apache Tomcat v8.0.
