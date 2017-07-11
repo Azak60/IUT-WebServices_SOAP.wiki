@@ -25,6 +25,7 @@ On nomme cette classe «Company».
 Nous allons maintenant la remplir, de son constructeur, ses attributs et ses méthodes.
 
 
+
 ### Etape 4 - Création de l'interface CompanyService
 L'interface permettra d'indiquer au Service comment utiliser la classe précédemment créee, en déclarant les prototypes des fonctions de la classe Company.
 > Effectuer un clic-droit sur le dossier JavaResources/src/[package].service puis : New -> Interface (Java)
