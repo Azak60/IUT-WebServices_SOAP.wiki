@@ -16,7 +16,7 @@ De multiples options sont disponibles ici pour modifier votre projet comme bon v
 Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dans cet exemple, Apache Tomcat v8.0.
 
 
-### Etape 3 - Création de la classede Company.java
+### Etape 3 - Création de la classe de Company.java
 Prochaine étape, la création de la classe Company.java. 
 C'est la classe contenant la logique métier de chaque "Company" de notre annuaire.
 > Effectuer un clic-droit sur le dossier JavaResources/src/[package].beans puis : New -> Class (Java)
@@ -34,12 +34,16 @@ On nomme cette interface «CompanyService.java».
 Cette classe possède le code source des corps des fonctions de la classe Company.
 Il est nécessaire d'écrire des méthodes qui retournerons des résultats renvoyés par le WebService.
 
-### Etape 6 - Génerer le webService et le client.
+### Etape 6 - Générer le webService et le client.
 > Effectuer un clic-droit sur la classe «Company.java» puis : New ->  Other -> Dossier Web Service -> Web Service
 > Cliquez sur suivant.
 
 Comme Web Service Type, sélectionnez : Bottom up Java beans Web Service et l’associer avec la classe «Company.java»
 Comme Client, nous allons utiliser un client qui sera généré automatiquement, sélectionner : Java Proxy
-    La Java Proxy est une classe Java générée comme une application afin d'implémenter la fonctionnalité de client.
+La Java Proxy est une classe Java générée comme une application afin d'implémenter la fonctionnalité de client.
 
-A ce stade vous pouvez choisir de déployer le WebService sur le serveur en cochant la case correspondante.
+Vous pouvez choisir de déployer le WebService sur le serveur tout de suite, en cochant la case base de donnée.
+
+### Etape 7 - Tester le WebService avec le client
+Après la génération, une nouvelle perspective s'ouvre et affiche un Panel contenant les méthodes de notre Service. 
+Lors du clic sur une méthode, les «inputs» de cette méthode du service sont affichées. Il suffit de valoriser les inputs, et de cliquer sur le bouton «Envoyer / Invoke». Les valeurs saisies seront envoyé au Web Service par l'intermédiaire du proxy que Eclipse à généré.
