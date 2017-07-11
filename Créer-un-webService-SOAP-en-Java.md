@@ -25,15 +25,16 @@ On nomme cette classe «Company».
 Nous allons maintenant la remplir, de son constructeur, ses attributs et ses méthodes.
 
 
-
 ### Etape 4 - Création de l'interface CompanyService
 L'interface permettra d'indiquer au Service comment utiliser la classe précédemment créee, en déclarant les prototypes des fonctions de la classe Company.
 > Effectuer un clic-droit sur le dossier JavaResources/src/[package].service puis : New -> Interface (Java)
 On nomme cette interface «CompanyService.java».
 
+
 ### Etape 5 - Création de la classe CompanyServiceImpl
 Cette classe possède le code source des corps des fonctions de la classe Company.
 Il est nécessaire d'écrire des méthodes qui retournerons des résultats renvoyés par le WebService.
+
 
 ### Etape 6 - Générer le WebService et le client.
 > Effectuer un clic-droit sur la classe «Company.java» puis : New ->  Other -> Dossier Web Service -> Web Service
@@ -43,8 +44,11 @@ Comme Web Service Type, sélectionnez : Bottom up Java beans Web Service et l’
 Comme Client, nous allons utiliser un client qui sera généré automatiquement, sélectionner : Java Proxy
 La Java Proxy est une classe Java générée comme une application afin d'implémenter la fonctionnalité de client.
 
-Vous pouvez choisir de déployer le WebService sur le serveur tout de suite, en cochant la case base de donnée.
+Vous pouvez choisir de déployer le WebService sur le serveur tout de suite, en cochant la case déployer.
+
 
 ### Etape 7 - Tester le WebService avec le client
 Après la génération, une nouvelle perspective s'ouvre et affiche un Panel contenant les méthodes de notre Service. 
 Lors du clic sur une méthode, les «inputs» de cette méthode du service sont affichées. Il suffit de valoriser les inputs, et de cliquer sur le bouton «Envoyer / Invoke». Les valeurs saisies seront envoyé au Web Service par l'intermédiaire du proxy que Eclipse à généré.
+
+Il est également possible de démarrer le proxy, en faisant un clic droit sur le fichier .wsdl -> Web Service -> Test with web service explorer.
