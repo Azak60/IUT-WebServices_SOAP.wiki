@@ -34,4 +34,8 @@ On nomme cette interface «CompanyService.java».
 Cette classe possède le code source des corps des fonctions de la classe Company.
 Il est nécessaire d'écrire des méthodes qui retournerons des résultats renvoyés par le WebService.
 
-### Etape 6 - Déploiement du Service.
+### Etape 6 - Génerer le webService et le client.
+> Effectuer un clic-droit sur la classe «Company.java» puis : New ->  Other -> Dossier Web Service -> Web Service
+> Cliquez sur suivant.
+
+Sélectionnez comme Web Service Type : Bottom up Java beans Web Service et l’associer avec la classe «Company.java»
