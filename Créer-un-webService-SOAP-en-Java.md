@@ -19,10 +19,19 @@ Une fois la création du projet terminée, il est nécessaire de sélectionner l
 ### Etape 3 - Création de Company.java
 Prochaine étape, la création de la classe Company.java. 
 C'est la classe contenant la logique métier de chaque "Company" de notre annuaire.
-> Effectuer un clic-droit sur le dossier JavaResources/src/[package] puis : New -> Class (Java)
+> Effectuer un clic-droit sur le dossier JavaResources/src/[package].beans puis : New -> Class (Java)
 On nomme cette classe «Company».
 
 Nous allons maintenant la remplir, de son constructeur, ses attributs et ses méthodes.
 
 
 ### Etape 4 - Création de l'interface CompanyService
+L'interface permettra d'indiquer au Service comment utiliser la classe précédemment créee, en déclarant les prototypes des fonctions de la classe Company.
+> Effectuer un clic-droit sur le dossier JavaResources/src/[package].service puis : New -> Interface (Java)
+On nomme cette interface «CompanyService.java».
+
+### Etape 5 - Création de la classe CompanyServiceImpl
+Cette classe possède le code source des corps des fonctions de la classe Company.
+Il est nécessaire d'écrire des méthodes qui retournerons des résultats renvoyés par le WebService.
+
+### Etape 6 - Déploiement du Service.
