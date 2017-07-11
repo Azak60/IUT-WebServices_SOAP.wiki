@@ -16,7 +16,7 @@ De multiples options sont disponibles ici pour modifier votre projet comme bon v
 Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dans cet exemple, Apache Tomcat v8.0.
 
 
-### Etape 3 - Création de Company.java
+### Etape 3 - Création de la classede Company.java
 Prochaine étape, la création de la classe Company.java. 
 C'est la classe contenant la logique métier de chaque "Company" de notre annuaire.
 > Effectuer un clic-droit sur le dossier JavaResources/src/[package].beans puis : New -> Class (Java)
@@ -38,4 +38,8 @@ Il est nécessaire d'écrire des méthodes qui retournerons des résultats renvo
 > Effectuer un clic-droit sur la classe «Company.java» puis : New ->  Other -> Dossier Web Service -> Web Service
 > Cliquez sur suivant.
 
-Sélectionnez comme Web Service Type : Bottom up Java beans Web Service et l’associer avec la classe «Company.java»
+Comme Web Service Type, sélectionnez : Bottom up Java beans Web Service et l’associer avec la classe «Company.java»
+Comme Client, nous allons utiliser un client qui sera généré automatiquement, sélectionner : Java Proxy
+    La Java Proxy est une classe Java générée comme une application afin d'implémenter la fonctionnalité de client.
+
+A ce stade vous pouvez choisir de déployer le WebService sur le serveur en cochant la case correspondante.
