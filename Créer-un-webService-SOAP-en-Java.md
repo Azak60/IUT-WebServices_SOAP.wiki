@@ -1,19 +1,17 @@
-## Le projet que nous allons réaliser est un projet Java utilisant des WebServices.
+## Le projet que nous allons réaliser est un projet Java utilisant des WebServices. Nous créerons un annuaire d'entreprise, avec quelques fonctions d'exemples. Nous apprendrons à mettre tout cela en place, depuis la création du projet jusqu'à l'utilisation de celui-ci.
 
 ### Pré-requis : 
 * JRE ou JDK Java d'installé sur la machine de développement
 * Un IDE (nous utiliserons Eclipse MARS)
-* Création du projet
-* Création de la classe Company
-* 
 
 
-### Etape 1
-Dans un 1er temps, il est nécessaire de créer un nouveau projet dans Eclipse de type «Dynamic Web Project».
+### Etape 1 - Création du projet
+Dans un premier temps, il est nécessaire de créer un nouveau projet dans Eclipse de type «Dynamic Web Project».
 De multiples options sont disponibles ici.
 
-### Etape 2
-Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dan cet exemple, Apache Tomcat v8.0.
+### Etape 2 - Sélection du serveur
+Une fois la création du projet terminée, il est nécessaire de sélectionner le serveur sur lequel le WebService sera déployé. Nous utiliserons dans cet exemple, Apache Tomcat v8.0.
 
-
-### Etape 3
+### Etape 3 - Création de Company.java
+Prochaine étape, la création de la classe Company.java. 
+C'est la classe contenant les méthodes et attributs de chaque "Company" de notre annuaire.
